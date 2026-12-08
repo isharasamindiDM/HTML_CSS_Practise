@@ -1,0 +1,33 @@
+.side-bar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  top: 56px;
+  width: 72px;
+}
+
+.icon-container{
+    width: 72px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.icon-container:hover{
+    background-color: rgb(228, 228, 228);
+    border-radius: 10px;
+}
+
+.side-bar-icons{
+    display: flex;
+    flex-direction:column;
+    font-size: 10px;
+}
+
+.side-bar-icons img{
+    height: 25px;
+    margin-bottom: 5px;
+}
